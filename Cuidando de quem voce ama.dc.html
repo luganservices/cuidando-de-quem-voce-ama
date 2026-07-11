@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;0,6..12,800;1,6..12,400&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#FAF5EF;color:#2B2733;font-family:"Nunito Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.6}
+  a{color:#8A5A3C;text-decoration:none}
+  a:hover{color:#6E4229}
+  h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-0.01em;margin:0}
+  @keyframes floaty{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(-2deg)}}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</helmet>
+
+<div style="overflow-x:hidden;width:100%">
+
+<!-- ===== STICKY HEADER ===== -->
+<header style="position:sticky;top:0;z-index:50;backdrop-filter:blur(12px);background:rgba(250,245,239,0.82);border-bottom:1px solid rgba(110,91,128,0.14)">
+  <div style="max-width:1120px;margin:0 auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px">
+    <div style="display:flex;align-items:center;gap:11px;min-width:0">
+      <span style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#EDE4F0;flex:none">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#6E5B80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 1 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg>
+      </span>
+      <span style="font-family:'Newsreader',serif;font-size:18px;font-weight:600;color:#4A3D5A;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Cuidando de quem você ama</span>
+    </div>
+    <a href="#oferta" style="flex:none;background:#D9784F;color:#fff;font-weight:800;font-size:14.5px;padding:11px 20px;border-radius:999px;box-shadow:0 6px 18px rgba(217,120,79,0.32);white-space:nowrap" style-hover="background:#C4633B;color:#fff">Quero o guia · R$34,90</a>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section style="position:relative;background:radial-gradient(1200px 620px at 78% -8%,#EBE0F0 0%,rgba(235,224,240,0) 62%),radial-gradient(900px 520px at 8% 110%,#F6E7DC 0%,rgba(246,231,220,0) 60%),#FAF5EF">
+  <div style="max-width:1120px;margin:0 auto;padding:76px 24px 84px;display:grid;grid-template-columns:1.08fr 0.92fr;gap:56px;align-items:center">
+    <div style="animation:fadeUp .7s ease both">
+      <span style="display:inline-flex;align-items:center;gap:8px;background:#EDE4F0;color:#6E5B80;font-weight:700;font-size:12.5px;letter-spacing:0.06em;text-transform:uppercase;padding:7px 14px;border-radius:999px">E-book · Guia prático</span>
+      <h1 style="font-size:clamp(38px,5vw,60px);margin:22px 0 0;color:#3A3047">Cuidar de alguém com Alzheimer fica <em style="font-style:italic;color:#6E5B80">menos pesado</em> quando você entende o que está acontecendo</h1>
+      <p style="font-size:19px;color:#5B5563;margin:22px 0 0;max-width:33em">Um guia simples, humano e prático para ajudar famílias a atravessar os principais desafios do Alzheimer no dia a dia: memória, comportamento, sono, alimentação, rotina, segurança e a sobrecarga de quem cuida.</p>
+      <p style="font-size:16.5px;color:#6E5B80;font-style:italic;font-family:'Newsreader',serif;margin:20px 0 0">Você não precisa enfrentar o Alzheimer sozinho.</p>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:32px 0 0">
+        <a href="#oferta" style="background:#D9784F;color:#fff;font-weight:800;font-size:17px;padding:17px 30px;border-radius:999px;box-shadow:0 12px 30px rgba(217,120,79,0.36)" style-hover="background:#C4633B;color:#fff">Quero acessar o guia agora →</a>
+        <span style="font-size:15px;color:#5B5563">por apenas <strong style="color:#3A3047;font-size:19px">R$34,90</strong></span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:18px;margin:26px 0 0;font-size:13.5px;color:#6b6472">
+        <span style="display:inline-flex;align-items:center;gap:7px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5E8C7D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Pagamento seguro</span>
+        <span style="display:inline-flex;align-items:center;gap:7px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5E8C7D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v5h5"/><path d="M4 4a2 2 0 0 1 2-2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/></svg>Material em PDF</span>
+        <span style="display:inline-flex;align-items:center;gap:7px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5E8C7D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Conteúdo educativo</span>
+      </div>
+    </div>
+    <div style="position:relative;display:flex;justify-content:center;align-items:center;perspective:1400px">
+      <div style="position:absolute;width:340px;height:340px;background:radial-gradient(circle,#E5D4EE 0%,rgba(229,212,238,0) 70%);filter:blur(8px)"></div>
+      <div style="position:relative;animation:floaty 6.5s ease-in-out infinite">
+        <img src="uploads/imagem.png" alt="Capa do e-book Cuidando de quem você ama" style="width:min(360px,72vw);height:auto;border-radius:14px;box-shadow:0 34px 70px -20px rgba(74,61,90,0.5),0 8px 22px rgba(74,61,90,0.18);display:block" />
+        <div style="position:absolute;bottom:-18px;right:-14px;background:#fff;border:1px solid rgba(110,91,128,0.14);box-shadow:0 12px 28px rgba(74,61,90,0.16);border-radius:14px;padding:12px 16px;display:flex;align-items:center;gap:10px">
+          <span style="font-family:'Newsreader',serif;font-size:26px;color:#6E5B80;line-height:1">47</span>
+          <span style="font-size:12.5px;color:#5B5563;line-height:1.25">páginas em<br>PDF prático</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OFFER BAND (top) ===== -->
+<section style="background:#4A3D5A;color:#F3ECEF">
+  <div style="max-width:1120px;margin:0 auto;padding:30px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px 34px;text-align:center">
+    <span style="font-family:'Newsreader',serif;font-size:22px;color:#fff">Acesse agora o e-book por apenas <strong style="color:#F4B98F">R$34,90</strong></span>
+    <a href="#oferta" style="background:#D9784F;color:#fff;font-weight:800;font-size:15.5px;padding:14px 26px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,0.25)" style-hover="background:#E88A62;color:#fff">Quero acessar o guia agora</a>
+  </div>
+  <div style="border-top:1px solid rgba(255,255,255,0.13);padding:14px 24px;font-size:13px;color:#C9BFD1;text-align:center">
+    Pagamento seguro · Acesso ao material em PDF · Conteúdo educativo e informativo &nbsp;—&nbsp; <span style="font-style:italic">este material não substitui avaliação ou acompanhamento médico individualizado.</span>
+  </div>
+</section>
+
+<!-- ===== 3 FEATURES ===== -->
+<section style="max-width:1120px;margin:0 auto;padding:82px 24px 20px">
+  <div style="text-align:center;max-width:24em;margin:0 auto 46px">
+    <span style="font-size:13px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#D9784F">Feito para quem cuida</span>
+    <h2 style="font-size:clamp(28px,3.6vw,40px);margin:14px 0 0;color:#3A3047">Um guia feito para a realidade de quem cuida</h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
+    <sc-for list="{{ features }}" as="f" hint-placeholder-count="3">
+      <div style="background:#fff;border:1px solid rgba(110,91,128,0.12);border-radius:18px;padding:30px 26px;box-shadow:0 8px 24px -14px rgba(74,61,90,0.24)">
+        <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:14px;background:#EDE4F0;color:#6E5B80;font-family:'Newsreader',serif;font-size:22px">{{ f.n }}</span>
+        <h3 style="font-size:20px;margin:20px 0 10px;color:#3A3047">{{ f.title }}</h3>
+        <p style="font-size:15.5px;color:#5B5563;margin:0">{{ f.text }}</p>
+      </div>
+    </sc-for>
+  </div>
+  <div style="text-align:center;margin:44px 0 0">
+    <a href="#oferta" style="display:inline-block;background:#D9784F;color:#fff;font-weight:800;font-size:16px;padding:15px 28px;border-radius:999px;box-shadow:0 10px 26px rgba(217,120,79,0.32)" style-hover="background:#C4633B;color:#fff">Quero acessar o guia agora</a>
+  </div>
+</section>
+
+<!-- ===== EMPATHY / PAIN ===== -->
+<section style="background:linear-gradient(180deg,#F3EBE3 0%,#F0E6EE 100%);margin-top:70px">
+  <div style="max-width:820px;margin:0 auto;padding:84px 24px">
+    <h2 style="font-size:clamp(27px,3.7vw,40px);color:#3A3047;text-align:center;max-width:16em;margin:0 auto">Talvez você não esteja cansado apenas da rotina. Talvez esteja cansado de <em style="font-style:italic;color:#6E5B80">não saber o que fazer</em>.</h2>
+    <p style="font-size:18px;color:#5B5563;margin:36px 0 0">Cuidar de alguém com Alzheimer não é simples.</p>
+    <ul style="list-style:none;padding:0;margin:20px 0 0;display:flex;flex-direction:column;gap:12px">
+      <li style="display:flex;gap:12px;font-size:17px;color:#4A4451"><span style="color:#B98BC7;font-family:'Newsreader',serif">—</span>A pessoa repete a mesma pergunta várias vezes.</li>
+      <li style="display:flex;gap:12px;font-size:17px;color:#4A4451"><span style="color:#B98BC7;font-family:'Newsreader',serif">—</span>O sono muda.</li>
+      <li style="display:flex;gap:12px;font-size:17px;color:#4A4451"><span style="color:#B98BC7;font-family:'Newsreader',serif">—</span>A alimentação se torna uma preocupação.</li>
+      <li style="display:flex;gap:12px;font-size:17px;color:#4A4451"><span style="color:#B98BC7;font-family:'Newsreader',serif">—</span>A agitação aparece sem explicação.</li>
+      <li style="display:flex;gap:12px;font-size:17px;color:#4A4451"><span style="color:#B98BC7;font-family:'Newsreader',serif">—</span>A família tenta ajudar, mas muitas vezes acaba discutindo, insistindo ou se sentindo culpada.</li>
+    </ul>
+    <blockquote style="margin:38px 0;padding:26px 30px;background:#fff;border-left:4px solid #6E5B80;border-radius:0 14px 14px 0;box-shadow:0 10px 28px -16px rgba(74,61,90,0.3)">
+      <span style="font-family:'Newsreader',serif;font-style:italic;font-size:23px;color:#4A3D5A">"Será que eu estou cuidando do jeito certo?"</span>
+    </blockquote>
+    <p style="font-size:17px;color:#5B5563;margin:0">O Alzheimer não afeta apenas a memória. Ele muda a rotina, o comportamento, a relação familiar e a saúde emocional de quem cuida. Por isso, muitas famílias se sentem perdidas, cansadas e cheias de dúvidas sobre o que é esperado da doença, o que pode ajudar e quando é hora de buscar orientação.</p>
+    <p style="font-size:18px;color:#3A3047;margin:22px 0 0;font-weight:600">A verdade é que ninguém nasce sabendo cuidar de alguém com Alzheimer. Mas, com a orientação certa, é possível atravessar essa jornada com mais clareza, menos culpa e mais humanidade.</p>
+    <div style="text-align:center;margin:40px 0 0">
+      <a href="#oferta" style="display:inline-block;background:#D9784F;color:#fff;font-weight:800;font-size:16px;padding:15px 28px;border-radius:999px;box-shadow:0 10px 26px rgba(217,120,79,0.32)" style-hover="background:#C4633B;color:#fff">Quero me sentir mais preparado(a)</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT THE BOOK ===== -->
+<section style="max-width:1040px;margin:0 auto;padding:88px 24px 0">
+  <div style="text-align:center;max-width:26em;margin:0 auto 20px">
+    <span style="font-size:13px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#D9784F">O e-book</span>
+    <h2 style="font-size:clamp(27px,3.6vw,40px);margin:14px 0 0;color:#3A3047">Conheça o e-book “Cuidando de quem você ama”</h2>
+  </div>
+  <p style="font-size:17.5px;color:#5B5563;text-align:center;max-width:44em;margin:0 auto">Um guia prático sobre Alzheimer para famílias, em PDF, criado pelo <strong style="color:#3A3047">Dr. Daniel Gusmão</strong> para orientar familiares e cuidadores que convivem com pessoas com Alzheimer. Reúne explicações acessíveis, estratégias práticas e reflexões importantes para cuidar melhor, decidir com mais segurança e lidar com os desafios emocionais dessa jornada.</p>
+  <p style="font-size:16px;color:#6E5B80;text-align:center;font-style:italic;font-family:'Newsreader',serif;margin:22px auto 0;max-width:40em">Este não é um manual técnico, nem uma promessa de cura. É um guia para consultar nos momentos em que você pensa:</p>
+  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:26px 0 0">
+    <sc-for list="{{ moments }}" as="m" hint-placeholder-count="5">
+      <span style="background:#EDE4F0;color:#4A3D5A;font-family:'Newsreader',serif;font-style:italic;font-size:16px;padding:10px 18px;border-radius:999px">{{ m }}</span>
+    </sc-for>
+  </div>
+</section>
+
+<!-- ===== 8 BENEFITS ===== -->
+<section style="max-width:1120px;margin:0 auto;padding:64px 24px 0">
+  <h2 style="font-size:clamp(25px,3.2vw,34px);color:#3A3047;text-align:center;margin:0 0 40px">O que este guia pode ajudar você a fazer</h2>
+  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:18px">
+    <sc-for list="{{ benefits }}" as="b" hint-placeholder-count="8">
+      <div style="display:flex;gap:16px;background:#fff;border:1px solid rgba(110,91,128,0.12);border-radius:16px;padding:22px 24px">
+        <span style="flex:none;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#E4F0EA;margin-top:2px">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#4E8C6A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        </span>
+        <div>
+          <h3 style="font-size:18.5px;margin:0 0 6px;color:#3A3047">{{ b.title }}</h3>
+          <p style="font-size:15px;color:#5B5563;margin:0">{{ b.text }}</p>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<!-- ===== FOR YOU IF ===== -->
+<section style="background:#4A3D5A;color:#F3ECEF;margin-top:84px">
+  <div style="max-width:900px;margin:0 auto;padding:76px 24px">
+    <h2 style="font-size:clamp(26px,3.4vw,38px);color:#fff;text-align:center;margin:0 0 8px">Este guia é para você se…</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin:40px 0 0">
+      <sc-for list="{{ forYou }}" as="y" hint-placeholder-count="6">
+        <div style="display:flex;gap:13px;align-items:flex-start">
+          <span style="flex:none;color:#F4B98F;margin-top:3px">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          </span>
+          <p style="font-size:16px;color:#E7DEEA;margin:0">{{ y }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SOCIAL PROOF ===== -->
+<section style="max-width:1040px;margin:0 auto;padding:82px 24px 0">
+  <div style="text-align:center;max-width:34em;margin:0 auto 30px">
+    <h2 style="font-size:clamp(24px,3.1vw,32px);color:#3A3047">Essas são algumas das perguntas que muitas famílias fazem</h2>
+    <p style="font-size:16px;color:#5B5563;margin:14px 0 0">Foi a partir dessas dúvidas reais, comuns no cuidado de pessoas com Alzheimer, que este guia foi criado.</p>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px">
+    <sc-for list="{{ questionsList }}" as="q" hint-placeholder-count="4">
+      <span style="background:#F3EBE3;border:1px solid rgba(110,91,128,0.12);color:#4A3D5A;font-family:'Newsreader',serif;font-style:italic;font-size:17px;padding:13px 22px;border-radius:14px">{{ q }}</span>
+    </sc-for>
+  </div>
+
+  <!-- authority -->
+  <div style="display:flex;gap:16px;align-items:center;justify-content:center;background:#EDE4F0;border-radius:18px;padding:24px 28px;margin:44px auto 0;max-width:44em">
+    <span style="flex:none;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:12px;background:#fff;color:#6E5B80">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>
+    </span>
+    <p style="font-size:15.5px;color:#4A3D5A;margin:0">O e-book possui <strong>ficha catalográfica, ISBN e referências científicas</strong> sobre Alzheimer, demência, sintomas comportamentais, sono, medicamentos potencialmente inadequados em idosos e suporte ao cuidador.</p>
+  </div>
+
+  <!-- testimonials (placeholder) -->
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:36px 0 0">
+    <sc-for list="{{ testimonials }}" as="t" hint-placeholder-count="3">
+      <div style="background:#fff;border:1px dashed rgba(110,91,128,0.3);border-radius:16px;padding:24px">
+        <div style="display:flex;gap:3px;color:#E0A24B;margin:0 0 12px">★★★★★</div>
+        <p style="font-family:'Newsreader',serif;font-style:italic;font-size:16px;color:#4A4451;margin:0 0 16px">{{ t.quote }}</p>
+        <div style="display:flex;align-items:center;gap:10px">
+          <span style="width:34px;height:34px;border-radius:50%;background:#EDE4F0"></span>
+          <span style="font-size:13.5px;color:#8b8494">{{ t.name }}</span>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+  <p style="text-align:center;font-size:12.5px;color:#a89ba9;margin:16px 0 0;font-style:italic">Espaços reservados para depoimentos reais de leitores — substitua antes de publicar.</p>
+</section>
+
+<!-- ===== AUTHOR ===== -->
+<section style="max-width:1080px;margin:0 auto;padding:88px 24px 0">
+  <div style="display:grid;grid-template-columns:0.82fr 1.18fr;gap:52px;align-items:center;background:linear-gradient(135deg,#F0E6EE 0%,#F3EBE3 100%);border-radius:26px;padding:44px;box-shadow:0 20px 50px -30px rgba(74,61,90,0.4)">
+    <div style="position:relative">
+      <img src="uploads/dr.png" alt="Dr. Daniel Gusmão" style="width:100%;height:auto;border-radius:20px;display:block;box-shadow:0 22px 44px -18px rgba(74,61,90,0.45)" />
+      <div style="position:absolute;bottom:-16px;left:-12px;background:#fff;border-radius:14px;padding:10px 16px;box-shadow:0 12px 26px rgba(74,61,90,0.18);font-size:13px;color:#6E5B80;font-weight:700">Médico de Família · Geriatria</div>
+    </div>
+    <div>
+      <span style="font-size:13px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#D9784F">O autor</span>
+      <h2 style="font-size:clamp(26px,3.3vw,36px);margin:14px 0 18px;color:#3A3047">Quem é o Dr. Daniel Gusmão</h2>
+      <p style="font-size:16.5px;color:#5B5563;margin:0 0 14px">Médico de Família, Pós-Graduado em Geriatria e Cuidados Paliativos, com atuação focada no cuidado ao idoso e no acompanhamento de famílias que lidam com doenças crônicas e neurodegenerativas.</p>
+      <p style="font-size:16.5px;color:#5B5563;margin:0 0 14px">Ao longo da minha prática, aprendi que tão importante quanto tratar sintomas é <strong style="color:#3A3047">orientar, escutar e apoiar quem cuida</strong>. Este guia é uma extensão desse cuidado.</p>
+      <p style="font-size:16.5px;color:#5B5563;margin:0 0 26px">Ele foi criado para familiares e cuidadores que precisam de explicações claras, acolhimento e direção diante de uma doença que transforma não apenas a memória, mas toda a rotina da família.</p>
+      <a href="#oferta" style="display:inline-block;background:#D9784F;color:#fff;font-weight:800;font-size:16px;padding:15px 28px;border-radius:999px;box-shadow:0 10px 26px rgba(217,120,79,0.32)" style-hover="background:#C4633B;color:#fff">Quero acessar o guia do Dr. Daniel</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTERS ===== -->
+<section style="max-width:1000px;margin:0 auto;padding:90px 24px 0">
+  <div style="text-align:center;max-width:26em;margin:0 auto 44px">
+    <span style="font-size:13px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#D9784F">O que você recebe</span>
+    <h2 style="font-size:clamp(26px,3.4vw,38px);margin:14px 0 12px;color:#3A3047">E-book em PDF, 47 páginas, em 7 capítulos objetivos</h2>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:12px">
+    <sc-for list="{{ chapters }}" as="c" hint-placeholder-count="7">
+      <div style="display:flex;gap:22px;align-items:flex-start;background:#fff;border:1px solid rgba(110,91,128,0.12);border-radius:16px;padding:24px 28px">
+        <span style="flex:none;font-family:'Newsreader',serif;font-size:34px;color:#C7B4D3;line-height:1;width:48px">{{ c.n }}</span>
+        <div>
+          <h3 style="font-size:19px;margin:0 0 6px;color:#3A3047">{{ c.title }}</h3>
+          <p style="font-size:15px;color:#5B5563;margin:0">{{ c.text }}</p>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<!-- ===== BONUS ===== -->
+<section style="max-width:1080px;margin:0 auto;padding:84px 24px 0">
+  <div style="background:#3A3047;border-radius:26px;padding:52px 44px;color:#F3ECEF;position:relative;overflow:hidden">
+    <div style="position:absolute;top:-60px;right:-40px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(217,120,79,0.35),rgba(217,120,79,0))"></div>
+    <div style="text-align:center;position:relative">
+      <span style="font-size:13px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#F4B98F">Bônus exclusivos</span>
+      <h2 style="font-size:clamp(25px,3.3vw,36px);color:#fff;margin:14px auto 12px;max-width:20em">Comprando hoje, você também recebe estes materiais de apoio</h2>
+      <p style="font-size:16px;color:#C9BFD1;max-width:38em;margin:0 auto">Além do e-book completo, você terá bônus práticos para consultar nos momentos de maior dúvida e insegurança.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:40px 0 0;position:relative">
+      <sc-for list="{{ bonuses }}" as="bo" hint-placeholder-count="3">
+        <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:16px;padding:26px 24px">
+          <span style="display:inline-block;background:#D9784F;color:#fff;font-weight:800;font-size:12px;letter-spacing:0.05em;padding:5px 12px;border-radius:999px">BÔNUS {{ bo.n }}</span>
+          <h3 style="font-size:18px;color:#fff;margin:16px 0 8px">{{ bo.title }}</h3>
+          <p style="font-size:14.5px;color:#C9BFD1;margin:0">{{ bo.text }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OFFER ===== -->
+<section id="oferta" style="scroll-margin-top:80px;background:linear-gradient(180deg,#F0E6EE 0%,#F3EBE3 100%);margin-top:88px">
+  <div style="max-width:720px;margin:0 auto;padding:84px 24px;text-align:center">
+    <h2 style="font-size:clamp(28px,3.8vw,42px);color:#3A3047;max-width:16em;margin:0 auto">Acesse agora o guia completo por apenas <em style="font-style:italic;color:#6E5B80">R$34,90</em></h2>
+    <p style="font-size:17px;color:#5B5563;margin:18px auto 0;max-width:34em">Por menos do que o valor de uma refeição, você terá em mãos um material organizado, escrito por médico, para ajudar sua família a lidar melhor com os principais desafios do Alzheimer.</p>
+
+    <div style="background:#fff;border:1px solid rgba(110,91,128,0.14);border-radius:22px;padding:38px 34px;margin:40px auto 0;box-shadow:0 24px 60px -30px rgba(74,61,90,0.45);text-align:left">
+      <p style="font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#8b8494;margin:0 0 18px;text-align:center">Você recebe</p>
+      <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:11px">
+        <sc-for list="{{ includes }}" as="i" hint-placeholder-count="6">
+          <li style="display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:#4A4451">
+            <span style="flex:none;color:#4E8C6A;margin-top:2px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>{{ i }}
+          </li>
+        </sc-for>
+      </ul>
+      <div style="display:flex;align-items:baseline;justify-content:center;gap:12px;margin:30px 0 4px">
+        <span style="font-size:17px;color:#a89ba9;text-decoration:line-through">De R$67,00</span>
+        <span style="font-family:'Newsreader',serif;font-size:52px;color:#3A3047;line-height:1">R$34,90</span>
+      </div>
+      <p style="text-align:center;font-size:13.5px;color:#8b8494;margin:0 0 24px">pagamento único · acesso imediato</p>
+      <a href="#" style="display:block;text-align:center;background:#D9784F;color:#fff;font-weight:800;font-size:19px;padding:19px 28px;border-radius:999px;box-shadow:0 14px 34px rgba(217,120,79,0.4)" style-hover="background:#C4633B;color:#fff">Quero comprar agora →</a>
+      <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:20px 0 0;font-size:12.5px;color:#8b8494">
+        <span>🔒 Pagamento seguro</span><span>· Acesso digital</span><span>· Material educativo</span>
+      </div>
+      <p style="text-align:center;font-size:12px;color:#a89ba9;margin:12px 0 0;font-style:italic">Não substitui consulta médica.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GUARANTEE ===== -->
+<section style="max-width:740px;margin:0 auto;padding:76px 24px 0">
+  <div style="display:flex;gap:28px;align-items:center;background:#fff;border:1px solid rgba(110,91,128,0.14);border-radius:22px;padding:36px 40px;box-shadow:0 14px 40px -26px rgba(74,61,90,0.4)">
+    <span style="flex:none;display:inline-flex;align-items:center;justify-content:center;width:88px;height:88px;border-radius:50%;background:#E4F0EA;color:#4E8C6A">
+      <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+    </span>
+    <div>
+      <h2 style="font-size:26px;color:#3A3047;margin:0 0 8px">Garantia incondicional de 7 dias</h2>
+      <p style="font-size:15.5px;color:#5B5563;margin:0">Você pode acessar o guia com tranquilidade. Se dentro de 7 dias perceber que o material não é para você, basta solicitar o reembolso conforme as regras da plataforma de pagamento. <strong style="color:#3A3047">Sem burocracia. Sem constrangimento.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section style="max-width:800px;margin:0 auto;padding:86px 24px 0">
+  <h2 style="font-size:clamp(26px,3.4vw,38px);color:#3A3047;text-align:center;margin:0 0 40px">Perguntas frequentes</h2>
+  <div style="display:flex;flex-direction:column;gap:12px">
+    <sc-for list="{{ faqs }}" as="q" hint-placeholder-count="9">
+      <div style="background:#fff;border:1px solid rgba(110,91,128,0.14);border-radius:14px;overflow:hidden">
+        <button onClick="{{ q.toggle }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;text-align:left;background:none;border:none;cursor:pointer;padding:20px 24px;font-family:'Nunito Sans',sans-serif;font-size:16.5px;font-weight:700;color:#3A3047">
+          {{ q.question }}
+          <span style="flex:none;color:#6E5B80;transform:{{ q.rot }};transition:transform .2s">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </span>
+        </button>
+        <sc-if value="{{ q.open }}" hint-placeholder-val="{{ false }}">
+          <p style="font-size:15px;color:#5B5563;margin:0;padding:0 24px 22px">{{ q.answer }}</p>
+        </sc-if>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section style="background:radial-gradient(900px 500px at 50% -10%,#5B4A6E 0%,#3A3047 70%);color:#F3ECEF;margin-top:90px">
+  <div style="max-width:720px;margin:0 auto;padding:92px 24px;text-align:center">
+    <h2 style="font-size:clamp(30px,4.2vw,46px);color:#fff;max-width:14em;margin:0 auto">Você não precisa cuidar sozinho(a)</h2>
+    <p style="font-size:18px;color:#D8CEDD;margin:24px auto 0;max-width:34em">Conviver com o Alzheimer traz dúvidas, cansaço e medo. Mas informação clara pode tornar essa jornada menos solitária. Este guia foi criado para ajudar você a cuidar melhor de quem ama — com mais segurança, menos culpa e mais humanidade.</p>
+    <a href="#" style="display:inline-block;background:#D9784F;color:#fff;font-weight:800;font-size:18px;padding:19px 36px;border-radius:999px;box-shadow:0 16px 40px rgba(217,120,79,0.4);margin:38px 0 0" style-hover="background:#E88A62;color:#fff">Quero acessar o guia agora por R$34,90</a>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer style="background:#2B2733;color:#9a92a6;padding:40px 24px;text-align:center">
+  <p style="font-family:'Newsreader',serif;font-size:18px;color:#C9BFD1;margin:0 0 10px">Cuidando de quem você ama</p>
+  <p style="font-size:13px;max-width:44em;margin:0 auto;line-height:1.7">Material educativo e informativo. Não substitui avaliação, diagnóstico ou acompanhamento médico individualizado. © Dr. Daniel Gusmão. Todos os direitos reservados.</p>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { open: 0 };
+
+  toggle(i) {
+    this.setState(s => ({ open: s.open === i ? -1 : i }));
+  }
+
+  renderVals() {
+    const features = [
+      { n: "1", title: "Linguagem simples", text: "Nada de termos técnicos difíceis. Escrito para familiares e cuidadores que precisam de orientação clara, prática e possível de aplicar." },
+      { n: "2", title: "Situações reais do dia a dia", text: "O que fazer quando o idoso fica agitado, como lidar com repetições, por que o sono muda, quando procurar ajuda e como proteger também quem cuida." },
+      { n: "3", title: "Orientação médica com olhar humano", text: "Criado pelo Dr. Daniel Gusmão a partir das dúvidas que surgem no cuidado ao idoso e no acompanhamento de famílias com doenças neurodegenerativas." },
+    ];
+
+    const moments = [
+      "“Isso é normal?”",
+      "“O que eu faço agora?”",
+      "“Quando devo procurar ajuda?”",
+      "“Como cuidar sem transformar tudo em conflito?”",
+      "“Como proteger quem está cuidando?”",
+    ];
+
+    const benefits = [
+      { title: "Entender melhor o Alzheimer", text: "Em linguagem simples, o que acontece com o cérebro, por que os sintomas surgem de forma gradual e por que não deve ser confundido com “coisa normal da idade”." },
+      { title: "Reconhecer sinais de alerta", text: "As diferenças entre alterações comuns do envelhecimento e sinais que merecem atenção: esquecimentos frequentes, repetições, dificuldade com tarefas simples e mudanças de comportamento." },
+      { title: "Lidar com repetições e esquecimentos", text: "Por que repetir perguntas não é provocação ou teimosia — e como responder com mais calma, protegendo a relação e reduzindo conflitos." },
+      { title: "Reduzir gatilhos de agitação", text: "Agitação e resistência costumam ser formas de comunicação de um cérebro sobrecarregado. Aprenda a observar ambiente, dor, fome, sono e barulho antes de pensar apenas em medicamentos." },
+      { title: "Organizar melhor a rotina", text: "Por que a previsibilidade traz segurança para quem tem Alzheimer e como pequenas adaptações reduzem ansiedade, confusão e desgaste." },
+      { title: "Cuidar do sono com mais segurança", text: "Insônia, despertares frequentes, inversão do ritmo e agitação noturna — a importância da rotina, luz natural, redução de estímulos e avaliação médica quando necessário." },
+      { title: "Lidar com a alimentação sem confronto", text: "Por que a falta de apetite acontece, como adaptar ambiente e apresentação dos alimentos e quando perda de peso, engasgos ou desidratação exigem atenção médica." },
+      { title: "Proteger também quem cuida", text: "Um capítulo dedicado à sobrecarga do cuidador: cansaço, culpa, privação de sono, ansiedade e o medo de não estar cuidando “do jeito certo”." },
+    ];
+
+    const forYou = [
+      "Você tem um familiar com Alzheimer e sente que precisa entender melhor o que está acontecendo.",
+      "Você cuida de um idoso com alterações de memória, comportamento, sono ou alimentação.",
+      "Você convive com repetições, agitação, agressividade, confusão ou resistência aos cuidados.",
+      "Você sente medo de piorar a situação por não saber como agir.",
+      "Você já se sentiu culpado por perder a paciência ou por achar que deveria fazer mais.",
+      "Você quer uma orientação clara, humana e prática para consultar sempre que surgir uma dúvida.",
+    ];
+
+    const questionsList = [
+      "“Isso é normal da idade?”",
+      "“O que eu faço quando ele fica agitado?”",
+      "“Por que o sono mudou tanto?”",
+      "“Estou fazendo certo?”",
+    ];
+
+    const testimonials = [
+      { quote: "Espaço reservado para o depoimento real de um leitor.", name: "Nome do leitor" },
+      { quote: "Espaço reservado para o depoimento real de um leitor.", name: "Nome do leitor" },
+      { quote: "Espaço reservado para o depoimento real de um leitor.", name: "Nome do leitor" },
+    ];
+
+    const chapters = [
+      { n: "01", title: "Entendendo o Alzheimer", text: "O que é, por que não é apenas “coisa da idade” e como a doença costuma evoluir." },
+      { n: "02", title: "Os primeiros sinais e quando ligar o alerta", text: "Como diferenciar mudanças esperadas do envelhecimento de sinais que merecem avaliação." },
+      { n: "03", title: "Lidando com o dia a dia", text: "Comunicação, rotina, segurança em casa, esquecimentos, repetições e erros comuns da família." },
+      { n: "04", title: "Agitação, agressividade e mudanças de comportamento", text: "Por que esses sintomas acontecem, o que ajuda, o que pode piorar e quando procurar ajuda." },
+      { n: "05", title: "Sono, insônia e inversão do ritmo", text: "Como entender as alterações do sono e quais medidas ambientais e comportamentais podem ajudar." },
+      { n: "06", title: "Falta de apetite e alimentação", text: "Como lidar com a recusa alimentar, mudanças no apetite, ambiente das refeições e sinais de alerta." },
+      { n: "07", title: "Cuidando de quem cuida", text: "Cansaço, culpa, sobrecarga, limites e a importância de pedir ajuda." },
+    ];
+
+    const bonuses = [
+      { n: "1", title: "Checklist: Quando procurar ajuda médica?", text: "Sinais de alerta relacionados a agitação, sono, alimentação, quedas, confusão súbita e sobrecarga do cuidador." },
+      { n: "2", title: "Guia rápido: episódio de agitação", text: "Um resumo visual com passos simples para reduzir estímulos, manter a segurança e evitar confrontos." },
+      { n: "3", title: "Rotina segura para pessoas com Alzheimer", text: "Um modelo simples para organizar horários, ambiente, sono, alimentação e atividades." },
+    ];
+
+    const includes = [
+      "E-book completo em PDF",
+      "47 páginas de conteúdo prático",
+      "Orientações sobre rotina, comportamento, sono, alimentação e cuidado do cuidador",
+      "Linguagem simples e acolhedora",
+      "Acesso imediato após a compra",
+      "Bônus práticos de apoio",
+    ];
+
+    const faqData = [
+      { question: "Este e-book é indicado para qualquer fase do Alzheimer?", answer: "O guia aborda temas que podem aparecer em diferentes momentos da doença, como sinais iniciais, rotina, comportamento, sono, alimentação e sobrecarga do cuidador. Como cada pessoa vive o Alzheimer de forma única, o conteúdo deve ser usado como orientação educativa, sem substituir acompanhamento médico." },
+      { question: "O material substitui uma consulta médica?", answer: "Não. O e-book tem caráter informativo e educativo. Ele não substitui avaliação, diagnóstico ou acompanhamento médico individualizado." },
+      { question: "Sou filho(a) ou cônjuge de uma pessoa com Alzheimer. Este guia serve para mim?", answer: "Sim. O guia foi criado principalmente para familiares de pessoas com Alzheimer e para quem convive diariamente com idosos com alterações de memória e comportamento." },
+      { question: "Também serve para cuidadores profissionais?", answer: "Sim. Cuidadores formais ou informais também podem se beneficiar do conteúdo, especialmente por abordar comunicação, rotina, agitação, sono, alimentação e autocuidado." },
+      { question: "O conteúdo é muito técnico?", answer: "Não. A proposta do guia é oferecer explicações simples, práticas e acolhedoras, sem termos técnicos difíceis, promessas irreais ou receitas milagrosas." },
+      { question: "Vou aprender como lidar com agitação e agressividade?", answer: "Sim. Há um capítulo específico sobre agitação, agressividade e mudanças de comportamento, explicando possíveis gatilhos, o que costuma ajudar, o que pode piorar e quando buscar ajuda." },
+      { question: "O guia fala sobre sono e alimentação?", answer: "Sim. O material traz capítulos específicos sobre sono, insônia, inversão do ritmo, falta de apetite e alimentação." },
+      { question: "Recebo o material impresso?", answer: "Não. O produto é um e-book digital em PDF." },
+      { question: "Como recebo o acesso?", answer: "Após a confirmação do pagamento, você receberá as instruções de acesso ao material pela plataforma de compra ou pelo e-mail cadastrado." },
+    ];
+
+    const faqs = faqData.map((f, i) => ({
+      question: f.question,
+      answer: f.answer,
+      open: this.state.open === i,
+      rot: this.state.open === i ? "rotate(180deg)" : "rotate(0deg)",
+      toggle: () => this.toggle(i),
+    }));
+
+    return { features, moments, benefits, forYou, questionsList, testimonials, chapters, bonuses, includes, faqs };
+  }
+}
+</script>
+</body>
+</html>
